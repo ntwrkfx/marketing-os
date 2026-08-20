@@ -1,0 +1,34 @@
+{
+  "name": "marketing-os",
+  "version": "1.1.0",
+  "description": "A complete marketing workflow plugin: audits, copy, hooks, paid-ads diagnosis, GEO/AEO, email, social, launches, positioning, competitive research, app-store optimization, and analytics.",
+  "author": {
+    "name": "Yuzzy Itaba"
+  },
+  "repository": "https://github.com/ntwrkfx/marketing-os",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "seo",
+    "geo",
+    "copywriting",
+    "cro",
+    "ads",
+    "email",
+    "positioning",
+    "analytics"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Marketing OS",
+    "shortDescription": "Reusable marketing workflows and audits",
+    "longDescription": "A skills-only marketing plugin with modular workflows for audits, copywriting, hooks, paid ads, GEO/AEO, email, social, launches, positioning, competitor analysis, app-store optimization, and honest analytics.",
+    "developerName": "Yuzzy Itaba",
+    "category": "Productivity",
+    "defaultPrompt": [
+      "Audit my landing page and prioritize the fixes.",
+      "Write and score ad hooks for this offer.",
+      "Diagnose this marketing performance data without inventing certainty."
+    ]
+  }
+}

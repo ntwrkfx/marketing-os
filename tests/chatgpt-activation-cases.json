@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "plugin": "marketing-os",
+  "positive": [
+    {
+      "prompt": "Audit my SaaS landing page and tell me why it is not converting.",
+      "expected_route": "audit"
+    },
+    {
+      "prompt": "Write 20 ad hooks for this product across different angles.",
+      "expected_route": "hooks"
+    },
+    {
+      "prompt": "Our CPM is rising and ROAS is falling. Diagnose what to test next.",
+      "expected_route": "paid-ads"
+    },
+    {
+      "prompt": "Rewrite this homepage so it is sharper and less AI-written.",
+      "expected_route": "copy"
+    },
+    {
+      "prompt": "Create a welcome email sequence for new users.",
+      "expected_route": "email"
+    },
+    {
+      "prompt": "Why does ChatGPT never cite our site? Run a GEO/AEO audit.",
+      "expected_route": "geo"
+    },
+    {
+      "prompt": "Tear down these three competitors and find our positioning gap.",
+      "expected_route": "competitive"
+    },
+    {
+      "prompt": "Design a launch plan for this new product feature.",
+      "expected_route": "launch"
+    }
+  ],
+  "negative": [
+    {
+      "prompt": "Debug this TypeScript build error.",
+      "expected_activation": false,
+      "reason": "Pure engineering"
+    },
+    {
+      "prompt": "Draft a motion to dismiss this lawsuit.",
+      "expected_activation": false,
+      "reason": "Legal"
+    },
+    {
+      "prompt": "Prepare a three-statement financial model.",
+      "expected_activation": false,
+      "reason": "Finance"
+    }
+  ]
+}
