@@ -1,0 +1,20 @@
+{
+  "name": "marketing-os-local",
+  "interface": {
+    "displayName": "Marketing OS"
+  },
+  "plugins": [
+    {
+      "name": "marketing-os",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
